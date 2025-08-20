@@ -1,0 +1,63 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.dylib
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Jupyter / outputs ---
+*.nbconvert.ipynb
+profile_default/
+# Keep notebooks but ignore big auto-save junk
+*.checkpoint.ipynb
+
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Data & artifacts ---
+data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.zip
+*.gz
+*.pkl
+*.joblib
+*.model
+*.bin
+*.h5
+*.onnx
+*.pt
+*.weights
+
+# allow a tiny sample if you want
+!data/sample_*.csv
+
+# --- Environment / secrets ---
+.env
+*.env
+.secrets/
+token_*.txt
+id_rsa
+id_ed25519
+*.key
+*.pem
+
+# --- Plots / reports ---
+reports/
+figures/
