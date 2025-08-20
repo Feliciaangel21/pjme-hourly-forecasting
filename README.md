@@ -3,8 +3,6 @@
 A clean, reproducible time-series workflow on **PJME hourly electricity demand**.  
 Built for portfolio readability and sound ML practice.
 
-![status](https://img.shields.io/badge/status-ready-brightgreen) ![license](https://img.shields.io/badge/license-MIT-blue)
-
 ## Objectives
 - Understand demand patterns (trend/seasonality) and data quality
 - Establish **baseline forecasts** (naïve & seasonal-naïve)
